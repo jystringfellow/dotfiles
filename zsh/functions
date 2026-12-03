@@ -221,15 +221,15 @@ workspace-pull() {
   done
 }
 
-claude() {
+claude-wg() {
   workgraph ai run -- claude "$@"
 }
 
-codex() {
+codex-wg() {
   workgraph ai run -- codex "$@"
 }
 
-agy() {
+agy-wg() {
   workgraph ai run -- agy "$@"
 }
 
