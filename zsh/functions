@@ -220,3 +220,19 @@ workspace-pull() {
     fi
   done
 }
+
+claude() {
+  workgraph ai run -- claude "$@"
+}
+
+codex() {
+  workgraph ai run -- codex "$@"
+}
+
+agy() {
+  workgraph ai run -- agy "$@"
+}
+
+claude-ent() {
+  CLAUDE_CONFIG_DIR="$HOME/.claude-enterprise" workgraph ai run -- claude "$@"
+}
