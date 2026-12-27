@@ -120,6 +120,17 @@ If you prefer to set things up manually:
 - Zsh completion system enabled via `compinit`
 - Shell aliases sourced from `~/.zsh-aliases` (symlinked, repository-location independent)
 - Shell functions sourced from `~/.zsh-functions` (symlinked), including `workspace-pull` to sync every repo in a VS Code `.code-workspace` (requires `jq`)
+- AI agent wrappers that launch each CLI through `workgraph ai run`, so the session is recorded and can be handed off or resumed later. Arguments pass through unchanged.
+
+  | Function | Runs |
+  |----------|------|
+  | `claude-wg` | `claude` |
+  | `codex-wg` | `codex` |
+  | `agy-wg` | `agy` |
+  | `copilot-wg` | `copilot` |
+  | `opencode-wg` | `opencode` |
+  | `claude-ent` | `claude` with `CLAUDE_CONFIG_DIR=~/.claude-enterprise` |
+
 - Machine-specific overrides in `~/.zshrc.local` (symlinked, untracked, gitignored)
 
 ---

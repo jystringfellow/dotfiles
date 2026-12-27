@@ -233,6 +233,14 @@ agy-wg() {
   workgraph ai run -- agy "$@"
 }
 
+copilot-wg() {
+  workgraph ai run -- copilot "$@"
+}
+
+opencode-wg() {
+  workgraph ai run -- opencode "$@"
+}
+
 claude-ent() {
   CLAUDE_CONFIG_DIR="$HOME/.claude-enterprise" workgraph ai run -- claude "$@"
 }
